@@ -1,0 +1,1 @@
+![Image of database schema for Brainwhizz](https://github.com/Preezey24/Brainwhizz/blob/master/support_docs/db_schema.png)
